@@ -1,5 +1,8 @@
 # StockPulse — Inventory & Order Management System
 
+> **Live Demo (GitHub Pages):** https://code-by-suraj.github.io/inventory-and-order-management/  
+> *(Runs in interactive browser demo mode on GitHub Pages; click **Fill** on the Login page.)*
+
 A practical full-stack **MERN** application designed for small businesses and retail shop owners to manage products, categories, stock levels, and customer orders.
 
 ## Features
